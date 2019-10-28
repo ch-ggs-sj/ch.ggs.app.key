@@ -32,6 +32,8 @@
             this.tableLayoutPanelMain = new System.Windows.Forms.TableLayoutPanel();
             this.panelFields = new System.Windows.Forms.Panel();
             this.tableLayoutPanelFields = new System.Windows.Forms.TableLayoutPanel();
+            this.checkBoxServerEditionLogin = new System.Windows.Forms.CheckBox();
+            this.labelServerEditionLogin = new System.Windows.Forms.Label();
             this.labelServerEdition = new System.Windows.Forms.Label();
             this.buttonCreateLicenseData = new System.Windows.Forms.Button();
             this.labelMaximumCountOfUsers = new System.Windows.Forms.Label();
@@ -88,26 +90,29 @@
             this.tableLayoutPanelFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 60F));
             this.tableLayoutPanelFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 60F));
             this.tableLayoutPanelFields.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanelFields.Controls.Add(this.checkBoxServerEditionLogin, 1, 2);
+            this.tableLayoutPanelFields.Controls.Add(this.labelServerEditionLogin, 0, 2);
             this.tableLayoutPanelFields.Controls.Add(this.labelServerEdition, 0, 1);
-            this.tableLayoutPanelFields.Controls.Add(this.buttonCreateLicenseData, 1, 7);
-            this.tableLayoutPanelFields.Controls.Add(this.labelMaximumCountOfUsers, 0, 2);
-            this.tableLayoutPanelFields.Controls.Add(this.maskedTextBoxProductId, 1, 3);
-            this.tableLayoutPanelFields.Controls.Add(this.labelProductId, 0, 3);
-            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseIsValidUntilDate, 0, 6);
+            this.tableLayoutPanelFields.Controls.Add(this.buttonCreateLicenseData, 1, 8);
+            this.tableLayoutPanelFields.Controls.Add(this.labelMaximumCountOfUsers, 0, 3);
+            this.tableLayoutPanelFields.Controls.Add(this.maskedTextBoxProductId, 1, 4);
+            this.tableLayoutPanelFields.Controls.Add(this.labelProductId, 0, 4);
+            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseIsValidUntilDate, 0, 7);
             this.tableLayoutPanelFields.Controls.Add(this.labelLicenseType, 0, 0);
-            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseDate, 0, 5);
-            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseKey, 0, 4);
-            this.tableLayoutPanelFields.Controls.Add(this.maskedTextBoxLicenseKey, 1, 4);
+            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseDate, 0, 6);
+            this.tableLayoutPanelFields.Controls.Add(this.labelLicenseKey, 0, 5);
+            this.tableLayoutPanelFields.Controls.Add(this.maskedTextBoxLicenseKey, 1, 5);
             this.tableLayoutPanelFields.Controls.Add(this.comboBoxLicenseType, 1, 0);
-            this.tableLayoutPanelFields.Controls.Add(this.numericUpDown1, 1, 2);
-            this.tableLayoutPanelFields.Controls.Add(this.dateTimePicker1, 1, 5);
-            this.tableLayoutPanelFields.Controls.Add(this.textBox1, 1, 6);
+            this.tableLayoutPanelFields.Controls.Add(this.numericUpDown1, 1, 3);
+            this.tableLayoutPanelFields.Controls.Add(this.dateTimePicker1, 1, 6);
+            this.tableLayoutPanelFields.Controls.Add(this.textBox1, 1, 7);
             this.tableLayoutPanelFields.Controls.Add(this.checckBoxServerEdition, 1, 1);
             this.tableLayoutPanelFields.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanelFields.Location = new System.Drawing.Point(5, 5);
             this.tableLayoutPanelFields.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanelFields.Name = "tableLayoutPanelFields";
-            this.tableLayoutPanelFields.RowCount = 9;
+            this.tableLayoutPanelFields.RowCount = 10;
+            this.tableLayoutPanelFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
             this.tableLayoutPanelFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
             this.tableLayoutPanelFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
             this.tableLayoutPanelFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
@@ -119,6 +124,30 @@
             this.tableLayoutPanelFields.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tableLayoutPanelFields.Size = new System.Drawing.Size(350, 252);
             this.tableLayoutPanelFields.TabIndex = 0;
+            // 
+            // checkBoxServerEditionLogin
+            // 
+            this.checkBoxServerEditionLogin.AutoSize = true;
+            this.checkBoxServerEditionLogin.Checked = true;
+            this.checkBoxServerEditionLogin.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkBoxServerEditionLogin.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.checkBoxServerEditionLogin.Location = new System.Drawing.Point(143, 59);
+            this.checkBoxServerEditionLogin.Name = "checkBoxServerEditionLogin";
+            this.checkBoxServerEditionLogin.Size = new System.Drawing.Size(54, 22);
+            this.checkBoxServerEditionLogin.TabIndex = 21;
+            this.checkBoxServerEditionLogin.UseVisualStyleBackColor = true;
+            // 
+            // labelServerEditionLogin
+            // 
+            this.labelServerEditionLogin.AutoSize = true;
+            this.labelServerEditionLogin.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.labelServerEditionLogin.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.labelServerEditionLogin.Location = new System.Drawing.Point(3, 56);
+            this.labelServerEditionLogin.Name = "labelServerEditionLogin";
+            this.labelServerEditionLogin.Size = new System.Drawing.Size(134, 28);
+            this.labelServerEditionLogin.TabIndex = 20;
+            this.labelServerEditionLogin.Text = "Server-Edition Login:";
+            this.labelServerEditionLogin.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // labelServerEdition
             // 
@@ -137,7 +166,7 @@
             this.tableLayoutPanelFields.SetColumnSpan(this.buttonCreateLicenseData, 3);
             this.buttonCreateLicenseData.Dock = System.Windows.Forms.DockStyle.Fill;
             this.buttonCreateLicenseData.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.buttonCreateLicenseData.Location = new System.Drawing.Point(142, 198);
+            this.buttonCreateLicenseData.Location = new System.Drawing.Point(142, 226);
             this.buttonCreateLicenseData.Margin = new System.Windows.Forms.Padding(2);
             this.buttonCreateLicenseData.Name = "buttonCreateLicenseData";
             this.buttonCreateLicenseData.Size = new System.Drawing.Size(176, 24);
@@ -151,7 +180,7 @@
             this.labelMaximumCountOfUsers.AutoSize = true;
             this.labelMaximumCountOfUsers.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelMaximumCountOfUsers.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.labelMaximumCountOfUsers.Location = new System.Drawing.Point(3, 56);
+            this.labelMaximumCountOfUsers.Location = new System.Drawing.Point(3, 84);
             this.labelMaximumCountOfUsers.Name = "labelMaximumCountOfUsers";
             this.labelMaximumCountOfUsers.Size = new System.Drawing.Size(134, 28);
             this.labelMaximumCountOfUsers.TabIndex = 3;
@@ -163,7 +192,7 @@
             this.maskedTextBoxProductId.BackColor = System.Drawing.Color.White;
             this.tableLayoutPanelFields.SetColumnSpan(this.maskedTextBoxProductId, 3);
             this.maskedTextBoxProductId.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.maskedTextBoxProductId.Location = new System.Drawing.Point(143, 87);
+            this.maskedTextBoxProductId.Location = new System.Drawing.Point(143, 115);
             this.maskedTextBoxProductId.Mask = "&&&&-&&&&-&&&&-&&&&";
             this.maskedTextBoxProductId.Name = "maskedTextBoxProductId";
             this.maskedTextBoxProductId.PromptChar = 'x';
@@ -175,7 +204,7 @@
             this.labelProductId.AutoSize = true;
             this.labelProductId.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelProductId.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.labelProductId.Location = new System.Drawing.Point(3, 84);
+            this.labelProductId.Location = new System.Drawing.Point(3, 112);
             this.labelProductId.Name = "labelProductId";
             this.labelProductId.Size = new System.Drawing.Size(134, 28);
             this.labelProductId.TabIndex = 6;
@@ -187,7 +216,7 @@
             this.labelLicenseIsValidUntilDate.AutoSize = true;
             this.labelLicenseIsValidUntilDate.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelLicenseIsValidUntilDate.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.labelLicenseIsValidUntilDate.Location = new System.Drawing.Point(3, 168);
+            this.labelLicenseIsValidUntilDate.Location = new System.Drawing.Point(3, 196);
             this.labelLicenseIsValidUntilDate.Name = "labelLicenseIsValidUntilDate";
             this.labelLicenseIsValidUntilDate.Size = new System.Drawing.Size(134, 28);
             this.labelLicenseIsValidUntilDate.TabIndex = 12;
@@ -211,7 +240,7 @@
             this.labelLicenseDate.AutoSize = true;
             this.labelLicenseDate.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelLicenseDate.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.labelLicenseDate.Location = new System.Drawing.Point(3, 140);
+            this.labelLicenseDate.Location = new System.Drawing.Point(3, 168);
             this.labelLicenseDate.Name = "labelLicenseDate";
             this.labelLicenseDate.Size = new System.Drawing.Size(134, 28);
             this.labelLicenseDate.TabIndex = 10;
@@ -223,7 +252,7 @@
             this.labelLicenseKey.AutoSize = true;
             this.labelLicenseKey.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelLicenseKey.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.labelLicenseKey.Location = new System.Drawing.Point(3, 112);
+            this.labelLicenseKey.Location = new System.Drawing.Point(3, 140);
             this.labelLicenseKey.Name = "labelLicenseKey";
             this.labelLicenseKey.Size = new System.Drawing.Size(134, 28);
             this.labelLicenseKey.TabIndex = 8;
@@ -235,7 +264,7 @@
             this.maskedTextBoxLicenseKey.BackColor = System.Drawing.Color.LightGray;
             this.tableLayoutPanelFields.SetColumnSpan(this.maskedTextBoxLicenseKey, 3);
             this.maskedTextBoxLicenseKey.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.maskedTextBoxLicenseKey.Location = new System.Drawing.Point(143, 115);
+            this.maskedTextBoxLicenseKey.Location = new System.Drawing.Point(143, 143);
             this.maskedTextBoxLicenseKey.Mask = "&&&&-&&&&-&&&&-&&&&";
             this.maskedTextBoxLicenseKey.Name = "maskedTextBoxLicenseKey";
             this.maskedTextBoxLicenseKey.PromptChar = 'x';
@@ -257,7 +286,7 @@
             // numericUpDown1
             // 
             this.numericUpDown1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.numericUpDown1.Location = new System.Drawing.Point(143, 59);
+            this.numericUpDown1.Location = new System.Drawing.Point(143, 87);
             this.numericUpDown1.Minimum = new decimal(new int[] {
             1,
             0,
@@ -278,7 +307,7 @@
             this.dateTimePicker1.CustomFormat = "";
             this.dateTimePicker1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dateTimePicker1.Location = new System.Drawing.Point(143, 143);
+            this.dateTimePicker1.Location = new System.Drawing.Point(143, 171);
             this.dateTimePicker1.Name = "dateTimePicker1";
             this.dateTimePicker1.Size = new System.Drawing.Size(114, 22);
             this.dateTimePicker1.TabIndex = 5;
@@ -287,7 +316,7 @@
             // 
             this.tableLayoutPanelFields.SetColumnSpan(this.textBox1, 2);
             this.textBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.textBox1.Location = new System.Drawing.Point(143, 171);
+            this.textBox1.Location = new System.Drawing.Point(143, 199);
             this.textBox1.Name = "textBox1";
             this.textBox1.ReadOnly = true;
             this.textBox1.Size = new System.Drawing.Size(114, 22);
@@ -344,6 +373,8 @@
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label labelServerEdition;
         private System.Windows.Forms.CheckBox checckBoxServerEdition;
+        private System.Windows.Forms.CheckBox checkBoxServerEditionLogin;
+        private System.Windows.Forms.Label labelServerEditionLogin;
     }
 }
 

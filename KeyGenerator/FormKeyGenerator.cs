@@ -40,7 +40,7 @@ namespace KeyGenerator
             license.InstallationType = checckBoxServerEdition.Checked ? License.InstallationTypes.Server : License.InstallationTypes.Desktop;
             license.LicenseType = comboBoxLicenseType.Text;
             license.TrialEnabled = false;
-            license.ServerInstallationLogin = true;
+            license.ServerInstallationLogin = checkBoxServerEditionLogin.Checked;
             license.MaximumCountOfUsers = int.Parse(numericUpDown1.Value.ToString());
             license.ActivationDate = dateTimePicker1.Value;
             license.PeriodTimeInMonths = LicenseProduct.GetList(new Dictionary<string, object>() {

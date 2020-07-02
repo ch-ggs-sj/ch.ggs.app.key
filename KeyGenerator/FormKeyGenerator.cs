@@ -1,7 +1,7 @@
 ﻿using CH.GGS.App.Security;
 using CH.GGS.Base;
 using CH.GGS.Base.App;
-using CH.GGS.DGM.View;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
@@ -10,13 +10,13 @@ namespace KeyGenerator
 {
     public partial class FormKeyGenerator : Form
     {
-        private License license = new License();
+        private readonly License license = new License();
 
         public FormKeyGenerator()
         {
             InitializeComponent();
 
-            Environment.InitializeCoreData();
+            CH.GGS.DGM.View.Environment.InitializeCoreData();
 
             CoreDataContext.KeepContextAlive = true;
             ClientDataContext.PersistantData = false;
@@ -43,17 +43,16 @@ namespace KeyGenerator
             license.ServerInstallationLogin = checkBoxServerEditionLogin.Checked;
             license.MaximumCountOfUsers = int.Parse(numericUpDown1.Value.ToString());
             license.ActivationDate = dateTimePicker1.Value;
-            license.PeriodTimeInMonths = LicenseProduct.GetList(new Dictionary<string, object>() {
-                { nameof(LicenseProduct.SoftwareProductId), SoftwareProduct.Get(nameof(SoftwareProduct.Name), license.ProductName).ID },
-                { nameof(LicenseProduct.LicenseTypeId), LicenseType.Get(nameof(LicenseType.Name), comboBoxLicenseType.Text).ID }
-            }).First().PeriodTimeInMonths;
+            license.PeriodTimeInMonths = Convert.ToInt32(numericUpDownLicenseTimePeriod.Value);
 
-            SaveFileDialog saveFileDialog = new SaveFileDialog();
-            saveFileDialog.InitialDirectory = System.Environment.GetFolderPath(System.Environment.SpecialFolder.MyDocuments);
-            saveFileDialog.Filter = $"{Properties.Resources.SaveDialogFilter_XmlFiles}|";
-            saveFileDialog.FilterIndex = 0;
-            saveFileDialog.FileName = "license.xml";
-            saveFileDialog.RestoreDirectory = true;
+            SaveFileDialog saveFileDialog = new SaveFileDialog
+            {
+                InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                Filter = $"{Properties.Resources.SaveDialogFilter_XmlFiles}|",
+                FilterIndex = 0,
+                FileName = "license.xml",
+                RestoreDirectory = true
+            };
 
             if (saveFileDialog.ShowDialog() == DialogResult.OK)
             {
@@ -67,6 +66,14 @@ namespace KeyGenerator
             }
 
             maskedTextBoxLicenseKey.Text = license.ActivationKey;
+        }
+
+        private void comboBoxLicenseType_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            numericUpDownLicenseTimePeriod.Value = LicenseProduct.GetList(new Dictionary<string, object>() {
+                { nameof(LicenseProduct.SoftwareProductId), SoftwareProduct.Get(nameof(SoftwareProduct.Name), license.ProductName).ID },
+                { nameof(LicenseProduct.LicenseTypeId), LicenseType.Get(nameof(LicenseType.Name), comboBoxLicenseType.Text).ID }
+            }).First().PeriodTimeInMonths;
         }
     }
 }

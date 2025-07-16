@@ -32,16 +32,21 @@ namespace KeyGenerator
 
             if (comboBoxLicenseType.Items.Count > 0)
                 comboBoxLicenseType.SelectedIndex = 0;
+
+            labelServerEditionLogin.DataBindings.Add(nameof(Label.Enabled), checkBoxServerEdition, nameof(CheckBox.Checked));
+            checkBoxServerEditionLogin.DataBindings.Add(nameof(Label.Enabled), checkBoxServerEdition, nameof(CheckBox.Checked));
         }
 
         private void buttonCreateLicenseData_Click(object sender, System.EventArgs e)
         {
             license.ProductName = "SimplyShipping";
-            license.InstallationType = checckBoxServerEdition.Checked ? License.InstallationTypes.Server : License.InstallationTypes.Desktop;
+            license.InstallationType = checkBoxServerEdition.Checked ? License.InstallationTypes.Server : License.InstallationTypes.Desktop;
             license.LicenseType = comboBoxLicenseType.Text;
             license.TrialEnabled = false;
             license.ServerInstallationLogin = checkBoxServerEditionLogin.Checked;
             license.MaximumCountOfUsers = int.Parse(numericUpDown1.Value.ToString());
+            license.HasOptionTransportRules = checkBoxOptionTransportRules.Checked;
+            license.HasOptionPackageMarking = checkBoxOptionPackageMarking.Checked;
             license.ActivationDate = dateTimePicker1.Value;
             license.PeriodTimeInMonths = Convert.ToInt32(numericUpDownLicenseTimePeriod.Value);
 
